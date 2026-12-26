@@ -1,61 +1,47 @@
-# WinLauncher Standard — Guides and sample CSV files
+# WinLauncher Standard
 
-ここが説明書の入口です。日本語・英語とも、下のPDFに操作説明をまとめています。別冊クイックスタートは不要で、最初の操作はPDFの2ページから確認できます。
+**[日本語マニュアル（PDF）](./WinLauncher_Standard_Manual_JA.pdf)　・　[English manual (PDF)](./WinLauncher_Standard_Manual_EN.pdf)**
 
-This is the single starting page. The PDFs below contain the instructions, including getting started on page 2; no separate Quick Start is required.
+v1.16.3　｜　[日本語サンプル](./samples/ja/README_JA.txt)　・　[English samples](./samples/en/README_EN.txt)　・　[v1.14.0 をお使いの方 / Using v1.14.0?](./archive/v1.14.0/README.md)
 
-## 日本語
+## 仕事の入口を、Alt＋Space ひとつに。
 
-**v1.14.0 の説明書です。Microsoft Store版v1.14.0は公開済みです。GitHubアカウントは不要です。**
+出張の精算表は Excel、領収書はフォルダ、旅費規程は SharePoint。よく使うものを「出張」で呼び出せるようにしてみましょう。
 
-- [日本語マニュアルを開く](./WinLauncher_Standard_Manual_JA.pdf)
-- [Launcher用サンプルCSV](./samples/ja/Launcher_Sample_JA.csv)
-- [Snippet用サンプルCSV](./samples/ja/Snippets_Sample_JA.csv)
-- [サンプルの使い方](./samples/ja/README_JA.txt)
+1. **まとめて登録する**　WinLauncher を起動し、エクスプローラーから精算表と領収書フォルダを Launcher の一覧へドラッグ＆ドロップします。どちらも元の場所に残ります。
+2. **リンクも加える**　旅費規程や Teams のチャットのリンクをコピーし、Launcher で **Alt＋V**。名前かタグに「出張」を入れ、**Ctrl＋Enter** で登録します。精算表やフォルダの名前に「出張」がなければ、各項目を選んで **Alt＋Enter** で同じタグを付けます。
+3. **次の出張で呼び出す**　**Alt＋Space** を押し、「出張」と入力します。登録した項目から **↑ ↓** で選び、**Ctrl＋Enter** で開きます。
 
-Store版はインストール後そのまま起動します。ZIP版は展開してWinLauncher.exeを起動してください。
+![「出張」で、登録した精算表、領収書フォルダ、申請サイト、旅費規程、Teams のチャットが並んだ例](./images/launcher-ja.png)
 
-①ファイル・フォルダ・URLを登録する → ②Alt+Spaceから名前やTagで検索する → ③↑↓で選んでCtrl+Enterで開く。
+**矢印キーで選んでも、入力カーソルは検索欄に残ります。** まだ候補が多ければ、そのまま次の言葉を打てます。短い英字タグを使うと、日本語に変換する手間も省けます。
 
-まず、普段よく開くファイルやフォルダを登録してみてください。次に必要になったときは、Alt+Spaceから名前やTagで探して開けます。自分の作業で探す手間が減るか、30日間の試用で確かめられます。
+[練習用 CSV](./samples/ja/Practice_JA.csv) と [使い方](./samples/ja/README_JA.txt) で、マニュアルの4〜5ページを試せます。練習用のリンクは架空なので、検索して選ぶところまでお試しください。
 
-ファイルやフォルダの登録はドラッグ＆ドロップから。Alt+VはコピーしたパスやURL、Alt+Nは手入力です。SnippetモードでAlt+Vを使うと、コピーした文章から定型文を登録します。
+## Your work, one Alt+Space away
 
-サンプルCSVは自動では読み込みません。Launcher用はLauncherモード、Snippet用はSnippetモードの「CSV取込」から選びます。架空のパスや例文を自分の環境へ書き換え、既存の一覧があれば先にCSVでバックアップしてください。
+Keep a spreadsheet, a receipts folder, a SharePoint policy and a Teams chat together under one search term.
 
-PDFはダウンロードして開くと、GitHubのプレビュー範囲に制限されず全ページを確認できます。
+1. **Add files and folders.** Start WinLauncher. Drag the spreadsheet and receipts folder from File Explorer onto the Launcher list together. The originals stay where they are.
+2. **Add links.** Copy a link to the policy or chat and press **Alt+V** in Launcher. Include “travel” in the name or tags and press **Ctrl+Enter** to save. If the spreadsheet or folder name lacks “travel”, press **Alt+Enter** on each entry to add that tag.
+3. **Find them next time.** Press **Alt+Space** and type “travel”. Select a saved entry with **↑ ↓** and press **Ctrl+Enter** to open it.
 
-## English
+![Five saved travel entries, including a spreadsheet, a folder and three links](./images/launcher-en.png)
 
-**Documentation for v1.14.0, now published on Microsoft Store. No GitHub account is needed.**
+**The cursor stays in the search box as you move through the list.** Keep typing to narrow the results. Try the tag shortcuts on pages 4–5 with the [practice CSV](./samples/en/Practice_EN.csv) and [instructions](./samples/en/README_EN.txt). The practice links are fictional. Stop after selecting a result.
 
-- [Open the English manual](./WinLauncher_Standard_Manual_EN.pdf)
-- [Launcher sample CSV](./samples/en/Launcher_Sample_EN.csv)
-- [Snippet sample CSV](./samples/en/Snippets_Sample_EN.csv)
-- [How to use the samples](./samples/en/README_EN.txt)
+## サンプル / Samples
 
-Store edition: install and launch. ZIP edition: extract the ZIP and run WinLauncher.exe.
+| 用途 / Purpose | 日本語 | English |
+| --- | --- | --- |
+| 検索練習 / Search practice | [Practice_JA.csv](./samples/ja/Practice_JA.csv) | [Practice_EN.csv](./samples/en/Practice_EN.csv) |
+| 登録例 / Launcher entries | [Launcher_Sample_JA.csv](./samples/ja/Launcher_Sample_JA.csv) | [Launcher_Sample_EN.csv](./samples/en/Launcher_Sample_EN.csv) |
+| 定型文 / Text templates | [Snippets_Sample_JA.csv](./samples/ja/Snippets_Sample_JA.csv) | [Snippets_Sample_EN.csv](./samples/en/Snippets_Sample_EN.csv) |
 
-Register a file, folder or URL. Press Alt+Space to search by name or tags. Select one item with Up/Down and press Ctrl+Enter to open it.
+## アプリの入手先 / Get WinLauncher
 
-Start by saving files or folders you open often. When you need one again, press Alt+Space, find it by name or tag, and open it. Use the 30-day trial to see whether this makes your own work easier.
+[Microsoft Store（30日間無料体験 / 30-day trial）](https://apps.microsoft.com/detail/9MTZJG4JPRG4)　・　[BOOTH](https://ryuhiworks.booth.pm/items/8665595)　・　[Gumroad](https://2782028985040.gumroad.com/l/winlauncher-standard)
 
-Drag and drop registers files and folders. Alt+V adds a copied path or URL, and Alt+N opens manual registration. In Snippet mode, Alt+V adds copied text as a reusable snippet.
+旧版の説明書とサンプル / Previous guides and samples　[v1.14.0](./archive/v1.14.0/README.md)　・　[v1.7.3](./archive/v1.7.3/README.md)
 
-Samples are optional and are not loaded automatically. In Launcher mode, use Import for the Launcher CSV. In Snippet mode, use Import for the Snippet CSV. Replace the example paths and text for your own environment. Export a CSV backup of your existing list first.
-
-Download a PDF to read all pages if GitHub shows only a limited preview.
-
-## Product pages / 製品ページ
-
-- [Microsoft Store — Japanese and English, 30-day trial](https://apps.microsoft.com/detail/9MTZJG4JPRG4)
-- [BOOTH](https://ryuhiworks.booth.pm/items/8665595)
-- [Gumroad](https://2782028985040.gumroad.com/l/winlauncher-standard)
-
-The application itself is available from the product pages. This repository contains documentation and samples.
-
-## Previous version / 旧版
-
-[v1.7.3 documentation and samples / 説明書とサンプル](./archive/v1.7.3/README.md)
-
-© 2026 RyuhiWorks
+© 2026 Ryuhi Works

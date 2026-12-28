@@ -1,5 +1,9 @@
 # WinLauncher Standard
 
+> **[WinLauncher の最新マニュアルとサンプル CSV](https://github.com/Ryuhi365/App-Manuals/tree/main/WinLauncher)**　今後の更新はリンク先に掲載します。以前の配布版をお使いの方は、引き続きこのページの資料もご利用いただけます。
+>
+> **[Latest WinLauncher manual and sample CSVs](https://github.com/Ryuhi365/App-Manuals/blob/main/WinLauncher/English.md)**　Future updates will appear there. The files below remain available for earlier releases.
+
 **[日本語マニュアル（PDF）](./WinLauncher_Standard_Manual_JA.pdf)　・　[English manual (PDF)](./WinLauncher_Standard_Manual_EN.pdf)**
 
 v1.16.3　｜　[日本語サンプル](./samples/ja/README_JA.txt)　・　[English samples](./samples/en/README_EN.txt)　・　[v1.14.0 をお使いの方 / Using v1.14.0?](./archive/v1.14.0/README.md)
